@@ -1,2 +1,2 @@
-## [Git Rules](https://github.com/codesquad-project-team/frontend/wiki/Issue-Managing)
+## [Issue Managing](https://github.com/codesquad-project-team/frontend/wiki/Issue-Managing)
 ## [CSS Rules](https://github.com/codesquad-project-team/frontend/wiki/CSS-Rules)
