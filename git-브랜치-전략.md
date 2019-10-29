@@ -1,5 +1,3 @@
-# git 브랜치 전략
-
 - develop에서 feature브랜치 따서 개발합니다.
 
 - feature 구현 완료 시 develop에 PR 보내서 코드 리뷰 후 merge합니다.
