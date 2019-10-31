@@ -6,7 +6,7 @@
 ## WHY?
 
 - feature를 develop으로 merge할 때는 develop상의 커밋 1개가 유의미한 기능단위를 갖게하기 위해 + log를 깔끔하게 관리하기 위해 squash merge를 합니다.
-- develop을 master로 merge할 때는 3-way-merge를 활용한 충돌 방지를 위해 그냥 merge합니다.
+- develop을 master로 merge할 때는 3-way-merge를 활용하기 위해 그냥 merge합니다.
 
 ## 과정
 
