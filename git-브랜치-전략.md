@@ -6,7 +6,10 @@
 ## WHY?
 
 - feature를 develop으로 merge할 때는 develop상의 커밋 1개가 유의미한 기능단위를 갖게하기 위해 + log를 깔끔하게 관리하기 위해 squash merge를 합니다.
-- develop을 master로 merge할 때는 3-way-merge를 활용하기 위해 그냥 merge합니다.
+- develop을 master로 merge할 때는 '달라진 부분'만 합치기 위해 그냥 merge합니다.
+  - 3-way-merge는 히스토리를 비교하여 '달라진 부분'만 합쳐줍니다.
+  - 3-way-merge를 활용하기 위해서는 커밋에 담긴 히스토리가 같아야 합니다.
+  - squash merge는 새로운 1개의 커밋을 만들기 때문에 히스토리가 바뀌어 버립니다.
 
 ## 과정
 
@@ -53,7 +56,7 @@
 2) 배포 확인 후 문제 발생 시 develop에서 수정하여 fix커밋 후 또 **develop 브랜치의 작업내역을 squash merge** 했지요.
 3) 이 때 2)에서 생성된 squash 커밋은 initial 커밋부터 fix커밋까지의 내역을 다 담고 있어요.
 4) 그런데 master 브랜치에는 이미 initial 커밋부터 fix커밋 직전의 작업내역은 존재하지요.
-5) 그래서 3)과 4)를 merge하려 했을 때 충돌이 발생했던 거였어요.
+5) 그래서 3)과 4)를 merge하려 했을 때 충돌이 발생했던 거였어요. 두 커밋이 같은 부분을 수정하고 있고, 히스토리가 같다는 사실을 모르니까.
 
 ### 해결방법
 
