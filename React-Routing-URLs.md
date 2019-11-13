@@ -1,7 +1,7 @@
 ## '/'
 - Main Page
 
-## '/post_upload'
+## '/post/upload'
 - Post upload page
 
 ## '/post/{postId}'
@@ -12,3 +12,6 @@
 
 ## '/profile/edit'
 - Profile Edit Page
+
+## '/signup'
+- Signup Page (닉네임 입력 페이지)
