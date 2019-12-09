@@ -7,7 +7,7 @@
 ## '/post/{postId}'
 - Detail Page
 
-## '/profile/{username}'
+## '/profile/@{username}'
 - Profile Page
 
 ## '/profile/edit'
