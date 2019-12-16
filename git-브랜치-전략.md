@@ -1,6 +1,6 @@
 ## TL;DR
 
-- master, develop를 기본으로 사용하고, 기능 단위 개발 시 feature 브랜치를 만들어 개발합니다.
+- master, develop을 기본으로 사용하고, 기능 단위 개발 시 feature 브랜치를 만들어 개발합니다.
 - feature에서 develop으로 merge는 깃헙으로 squash merge를 합니다.
 - develop에서 master로 merge는 git cli로 그냥 merge 합니다.
 
